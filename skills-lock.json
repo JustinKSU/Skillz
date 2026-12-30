@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "skills": {
+    "create-skill": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/create-skill/SKILL.md",
+      "computedHash": "fc72619041e6c654887c6587c3a99424d8a3be5f4d1423982d5d040f31bc8a46"
+    },
+    "csharp-expert": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/csharp-expert/SKILL.md",
+      "computedHash": "0f1113fc7a76f1b75c6ccd4eb429a485046c08954ab5ddc5ac2dac7b61762350"
+    },
+    "dotnet-breaking-changes": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/dotnet-breaking-changes/SKILL.md",
+      "computedHash": "d0aed71c730bf1aa5f4e993eb2229dfdbece7e57d345d43a363d7e7f78e7045f"
+    },
+    "dotnet-test-runner": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-test/skills/dotnet-test-runner/SKILL.md",
+      "computedHash": "af7c4de15ceca014e40c45426ad431eb20a27dbe284411d8533edf3aebc23774"
+    },
+    "dump-collect": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-diag/skills/dump-collect/SKILL.md",
+      "computedHash": "a487a0bac4649469d0e9efdbedb8d4770c50162c7a06328ffb7ffd25a04f1f42"
+    },
+    "improve-skill-quality": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/improve-skill-quality/SKILL.md",
+      "computedHash": "a30c524f07864c8679d914271a090161f06737802bcf511fd05b71ec10e3c492"
+    },
+    "msbuild": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet/skills/msbuild/SKILL.md",
+      "computedHash": "587eb7b3bcc583103d69bfd59467fa0afbbe065b160c1b3750c54c8b166c513b"
+    },
+    "msbuild-antipatterns": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-msbuild/skills/msbuild-antipatterns/SKILL.md",
+      "computedHash": "8ed86b8960063a13c63fd697db289b7338bda4c1114fa061ea943bb292dfd31f"
+    },
+    "system-text-json-net11": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet11/skills/system-text-json-net11/SKILL.md",
+      "computedHash": "1f229e55bd4c46d634054345dbebce501651d49db0c0e9d333afa80f82f77333"
+    },
+    "test-authoring": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-test/skills/test-authoring/SKILL.md",
+      "computedHash": "270b8ab2638a0a11ba4cb360bbdc3bde21a78dceb99e8f61f248aa638ab1ba8a"
+    },
+    "test-evidence": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-test/skills/test-evidence/SKILL.md",
+      "computedHash": "6fca6721efaa221896733c55c5ebe925049807f35a51db3be37c63aa47b1fb8c"
+    },
+    "test-review": {
+      "source": "dotnet/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/dotnet-test/skills/test-review/SKILL.md",
+      "computedHash": "fcef6037efd5ac3affcee67a0edbb560d919644c3b594b6115c5017d6d891890"
+    }
+  }
+}
