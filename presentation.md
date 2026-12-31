@@ -9,8 +9,12 @@ permalink: /presentation.html
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DNX - Justin Roseberg</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
   <style>
+	:root {
+	  --r-background-color: #000;
+	}
+
 	.reveal .presenter {
 	  font-size: 0.55em;
 	  margin-top: 0.6em;
@@ -43,7 +47,7 @@ permalink: /presentation.html
 	<div class="slides">
 	  <section>
 		<h1>DNX</h1>
-		<p class="presenter">Justin Roseberg</p>
+		<p class="presenter">Justin Rosenberg</p>
 	  </section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_31_47-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:31 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_45_31-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:45 PM"></section>
