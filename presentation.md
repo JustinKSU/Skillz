@@ -47,12 +47,13 @@ permalink: /presentation.html
 	<div class="slides">
 	  <section>
 		<h1>DNX</h1>
-		<p class="presenter">Justin Rosenberg</p>
+		<p class="presenter">Justin Rosenb
+		erg</p>
 	  </section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_31_47-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:31 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_45_31-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:45 PM"></section>
-	  <section class="image-slide"><img src="images/2026-12-30 14_47_29-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:47 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 15_41_57-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 3:41 PM"></section>
+	  <section class="image-slide"><img src="images/2026-12-30 14_47_29-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:47 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 15_46_30-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 3:46 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 15_48_00-StringValue21.json - StringValue21.json - Microsoft SQL Server Management Studio.png" alt="Screenshot from 3:48 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 15_48_27-StringValue21.json - StringValue21.json - Microsoft SQL Server Management Studio.png" alt="Screenshot from 3:48 PM"></section>
