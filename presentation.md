@@ -47,8 +47,7 @@ permalink: /presentation.html
 	<div class="slides">
 	  <section>
 		<h1>DNX</h1>
-		<p class="presenter">Justin Rosenb
-		erg</p>
+		<p class="presenter">Justin Rosenberg</p>
 	  </section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_31_47-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:31 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 14_45_31-Skillz - Microsoft Visual Studio.png" alt="Screenshot from 2:45 PM"></section>
@@ -66,6 +65,10 @@ permalink: /presentation.html
 	  <section class="image-slide"><img src="images/2026-12-30 16_03_39-Skillz - SKILL.md - Microsoft Visual Studio.png" alt="Screenshot from 4:03 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 16_03_48-Skillz - SKILL.md - Microsoft Visual Studio.png" alt="Screenshot from 4:03 PM"></section>
 	  <section class="image-slide"><img src="images/2026-12-30 16_22_59-KCNUG - Microsoft Visual Studio.png" alt="Screenshot from 4:22 PM"></section>
+	  <section>
+		<h1>The End</h1>
+	  </section>
+
 	</div>
   </div>
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
